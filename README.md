@@ -1,2 +1,1 @@
-# Java
-Exercises for learning programming using Java
+This repository contains the code I have built while learning Java using a Project based approach. Each project (scenario) will have its own folder with a README describing the scenario.
